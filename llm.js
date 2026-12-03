@@ -22,6 +22,7 @@ export async function ask(question) {
         { role: "system", content: SYSTEM },  
         { role: "user", content: question },   
       ],
+      reasoning_effort: "low",
     }),
   });
   if (!res.ok) throw new Error(`LLM: HTTP ${res.status}`);
